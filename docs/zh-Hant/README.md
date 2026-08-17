@@ -22,9 +22,6 @@
 橫向：  
 ![Monitors](../../assets/images/monitor1.webp)
 
-縱向：  
-![Monitors](../../assets/images/monitor3.webp)
-
 現在您可以識別工作流程中的瓶頸，知道何時該重新啟動伺服器、卸載模型甚至關閉一些分頁！您還可以設定重新整理頻率以及要顯示哪些資源：
 
 ![Monitors](../../assets/images/monitor-settings.png)

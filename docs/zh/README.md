@@ -22,9 +22,6 @@
 横向：  
 ![Monitors](../../assets/images/monitor1.webp)
 
-纵向：  
-![Monitors](../../assets/images/monitor3.webp)
-
 现在您可以识别工作流中的瓶颈，知道何时该重启服务器、卸载模型甚至关闭一些标签页！您还可以配置刷新频率以及要显示哪些资源：
 
 ![Monitors](../../assets/images/monitor-settings.png)

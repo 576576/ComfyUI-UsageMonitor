@@ -18,9 +18,6 @@
 {{descriptions.horizontal}}  
 ![Monitors]({{icon_prefix}}assets/images/monitor1.webp)
 
-{{descriptions.vertical}}  
-![Monitors]({{icon_prefix}}assets/images/monitor3.webp)
-
 {{descriptions.monitorConfig}}
 
 ![Monitors]({{icon_prefix}}assets/images/monitor-settings.png)

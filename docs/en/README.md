@@ -22,9 +22,6 @@ Watch your system resources (CPU, GPU, RAM, VRAM, GPU temperature and disk space
 Horizontal:  
 ![Monitors](../../assets/images/monitor1.webp)
 
-Vertical:  
-![Monitors](../../assets/images/monitor3.webp)
-
 Now you can identify the bottlenecks in your workflow and know when it's time to restart the server, unload models or even close some tabs! You can configure the refresh rate and which resources to show:
 
 ![Monitors](../../assets/images/monitor-settings.png)
